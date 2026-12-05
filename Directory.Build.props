@@ -1,5 +1,7 @@
 <Project>
   <PropertyGroup Condition="'$(AimAiBuildRoot)' != ''">
+    <!-- A source archive and an equivalent Git checkout are the same build input. -->
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
     <PathMap>$(MSBuildThisFileDirectory)=/_/src/,$(AimAiBuildRoot)/=/_/build/</PathMap>
   </PropertyGroup>
 </Project>
