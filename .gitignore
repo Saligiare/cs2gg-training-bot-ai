@@ -1,0 +1,12 @@
+.cache/
+dist/
+bin/
+obj/
+*.user
+*.pdb
+*.dll
+*.exe
+*.zip
+*.json.gz
+__pycache__/
+.DS_Store
