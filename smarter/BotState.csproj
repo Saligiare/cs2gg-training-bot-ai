@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><Deterministic>true</Deterministic><DebugType>embedded</DebugType><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>
+  <PropertyGroup>
+    <AimAiDataDirectory Condition="'$(AimAiDataDirectory)' == ''">$(MSBuildThisFileDirectory)../.cache/sample-data</AimAiDataDirectory>
+  </PropertyGroup>
+  <ItemGroup><Reference Include="$(AimAiApiDirectory)/*.dll" Private="false" /><Reference Include="$(AimAiControllerApi)" Private="false" /></ItemGroup>
+  <ItemGroup>
+    <Compile Include="../bridge/SearchReturn.cs" Link="Navigation/SearchReturn.cs" />
+    <Compile Include="../bridge/TrainingMovementArea.cs" Link="Navigation/TrainingMovementArea.cs" />
+    <Compile Include="../bridge/PlatformJumpInput.cs" Link="Navigation/PlatformJumpInput.cs" />
+    <Compile Include="../bridge/PlatformJumpCatalog.cs" Link="Navigation/PlatformJumpCatalog.cs" />
+    <Compile Include="../bridge/ParkourNavigation.cs" Link="Navigation/ParkourNavigation.cs" />
+    <Compile Include="../bridge/PlatformGround.cs" Link="Navigation/PlatformGround.cs" />
+    <Compile Include="../bridge/PlatformJumpLanding.cs" Link="Navigation/PlatformJumpLanding.cs" />
+    <Compile Include="../bridge/TrainingSearchScope.cs" Link="Navigation/TrainingSearchScope.cs" />
+    <Compile Include="../bridge/TrainingAiEvidence.cs" Link="Diagnostics/TrainingAiEvidence.cs" />
+    <Compile Include="../bridge/NativePathLayout.cs" Link="Navigation/NativePathLayout.cs" />
+    <Compile Include="../bridge/NativeMoveTo.cs" Link="Navigation/NativeMoveTo.cs" />
+    <Compile Include="../bridge/NativeAttackPerception.cs" Link="Navigation/NativeAttackPerception.cs" />
+    <EmbeddedResource Include="$(AimAiDataDirectory)/*.json.gz" LogicalName="Parkour.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+{
+  "cs2-parkour-coordinates.json.gz": {
+    "m1xerLocalMarkers": {"markers": []},
+    "maps": {
+      "cs2gg_example": {
+        "workshop": {"alignment": "none", "checkpoints": []},
+        "candidateTransitions": []
+      }
+    }
+  },
+  "cs2-bot-jump-offline-screening.json.gz": {
+    "maps": {"cs2gg_example": {"selected": []}}
+  },
+  "navigation-meshes.json.gz": {
+    "cs2gg_example": [
+      [1, [2], [[0, 0, 0], [80, 0, 0], [80, 80, 0], [0, 80, 0]]],
+      [2, [1], [[80, 0, 0], [160, 0, 0], [160, 80, 0], [80, 80, 0]]]
+    ]
+  },
+  "navigation-ladders.json.gz": {"cs2gg_example": []}
+}

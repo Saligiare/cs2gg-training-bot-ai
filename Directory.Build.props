@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup Condition="'$(AimAiBuildRoot)' != ''">
+    <PathMap>$(MSBuildThisFileDirectory)=/_/src/,$(AimAiBuildRoot)/=/_/build/</PathMap>
+  </PropertyGroup>
+</Project>
